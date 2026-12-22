@@ -136,6 +136,7 @@ def main():
     train_parser.set_defaults(func=_train_handle)
 
     args = parser.parse_args()
+    setup_debug_logging(args)
     args.func(args)
     
 if __name__ == '__main__': main()
